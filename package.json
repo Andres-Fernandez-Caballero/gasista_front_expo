@@ -1,22 +1,40 @@
 {
   "name": "gasista",
   "version": "1.0.0",
-  "main": "index.ts",
+  "main": "expo-router/entry",
   "dependencies": {
+    "@react-navigation/native": "^7.5.5",
+    "@tamagui/config": "^3.3.3",
+    "@tamagui/web": "3.3.3",
     "expo": "~58.1.5",
+    "expo-constants": "~58.0.16",
+    "expo-font": "~58.0.12",
+    "expo-linking": "~58.0.18",
+    "expo-router": "~58.1.2",
     "expo-status-bar": "~58.0.6",
+    "expo-symbols": "~58.0.5",
     "react": "19.3.0",
-    "react-native": "0.88.2"
+    "react-dom": "19.3.0",
+    "react-native": "0.88.2",
+    "react-native-safe-area-context": "~5.11.1",
+    "react-native-screens": "~4.31.0",
+    "react-native-web": "^0.21.4",
+    "tamagui": "^3.3.3"
   },
   "devDependencies": {
+    "@tamagui/cli": "^3.3.3",
     "@types/react": "~19.3.0",
+    "eslint": "^9.0.0",
+    "eslint-config-expo": "~58.0.4",
     "typescript": "~6.0.3"
   },
   "scripts": {
-    "start": "expo start",
+    "start": "expo start -c",
     "android": "expo start --android",
     "ios": "expo start --ios",
-    "web": "expo start --web"
+    "web": "expo start --web",
+    "lint": "expo lint",
+    "tamagui:generate-css": "npx tamagui generate-css --output public/tamagui.generated.css"
   },
   "private": true
 }
